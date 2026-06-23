@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>敏捷開發時間追蹤與任務看板</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>敏捷開發時間追蹤與任務看板系統</h1>
+    <form id="task-form" class="task-form">
+      <input id="task-title" type="text" placeholder="輸入新任務名稱" required />
+      <select id="task-column">
+        <option value="todo">待辦事項 (To Do)</option>
+        <option value="doing">進行中 (Doing)</option>
+        <option value="done">已完成 (Done)</option>
+      </select>
+      <button type="submit">新增任務</button>
+    </form>
+  </header>
+
+  <main class="board-container">
+    <section class="board-column" data-status="todo">
+      <h2>待辦事項</h2>
+      <div class="column-content" id="todo-column" data-status="todo"></div>
+    </section>
+
+    <section class="board-column" data-status="doing">
+      <h2>進行中</h2>
+      <div class="column-content" id="doing-column" data-status="doing"></div>
+    </section>
+
+    <section class="board-column" data-status="done">
+      <h2>已完成</h2>
+      <div class="column-content" id="done-column" data-status="done"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
